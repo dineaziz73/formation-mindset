@@ -1,0 +1,1328 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>L'Argent sans Honte — Formation Psychologie de l'Argent en Afrique 2026</title>
+
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SJQCEGS8SH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-SJQCEGS8SH');
+</script>
+
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','806580201822678');fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=806580201822678&ev=PageView&noscript=1"/></noscript>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@700&display=swap" rel="stylesheet"/>
+
+<style>
+:root {
+  --v:   #2D1B69;
+  --vc:  #4A2C9A;
+  --vp:  #EDE8F8;
+  --or:  #D4900A;
+  --orc: #F0B429;
+  --orp: #FEF3DC;
+  --r:   #C0392B;
+  --g:   #1A7A4A;
+  --gp:  #E8F8EF;
+  --n:   #0F0A1E;
+  --gr:  #6B6B8A;
+  --gc:  #F4F3FA;
+  --w:   #FAFAFA;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--w);color:var(--n);overflow-x:hidden;}
+
+/* TOPBAR */
+.topbar{background:var(--n);padding:10px 20px;text-align:center;font-size:13px;
+  font-weight:600;color:rgba(255,255,255,.85);position:sticky;top:0;z-index:200;
+  display:flex;align-items:center;justify-content:center;gap:8px;}
+.topbar .dot{width:8px;height:8px;background:#4CAF50;border-radius:50%;
+  animation:blink 1.5s infinite;flex-shrink:0;}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+.topbar strong{color:var(--orc);}
+
+/* HERO */
+.hero{background:var(--n);padding:80px 20px 60px;position:relative;overflow:hidden;}
+.hero::before{content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse at 10% 90%,rgba(45,27,105,.7) 0%,transparent 55%),
+             radial-gradient(ellipse at 90% 10%,rgba(212,144,10,.1) 0%,transparent 50%);
+  pointer-events:none;}
+.hero-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;
+  gap:48px;align-items:center;position:relative;z-index:1;}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;
+  background:rgba(212,144,10,.12);border:1px solid rgba(212,144,10,.35);
+  border-radius:100px;padding:6px 16px;font-size:11px;font-weight:700;
+  letter-spacing:2px;text-transform:uppercase;color:var(--orc);margin-bottom:24px;}
+.hero-title{font-family:'Playfair Display',serif;font-size:clamp(36px,4.5vw,58px);
+  font-weight:900;color:#fff;line-height:1.1;margin-bottom:20px;}
+.hero-title em{font-style:italic;color:var(--orc);}
+.hero-sub{font-size:clamp(15px,1.6vw,17px);color:rgba(255,255,255,.65);
+  line-height:1.8;margin-bottom:32px;font-weight:400;}
+.hero-sub strong{color:rgba(255,255,255,.9);font-weight:700;}
+.hero-proof{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:36px;}
+.hp-item{display:flex;align-items:center;gap:7px;font-size:13px;
+  color:rgba(255,255,255,.6);}
+.hp-tick{width:18px;height:18px;background:rgba(26,122,74,.3);border:1px solid var(--g);
+  border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-size:9px;color:#6ED48A;flex-shrink:0;}
+.hero-cta{display:flex;flex-direction:column;gap:12px;}
+.btn-main{display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  background:linear-gradient(135deg,var(--or),var(--orc),var(--or));
+  background-size:200% auto;color:var(--n);font-family:'Plus Jakarta Sans',sans-serif;
+  font-weight:800;font-size:17px;padding:20px 44px;border-radius:12px;border:none;
+  cursor:pointer;text-decoration:none;
+  transition:all .3s;box-shadow:0 8px 32px rgba(212,144,10,.4);
+  letter-spacing:.2px;width:fit-content;position:relative;overflow:hidden;
+  animation:shine 3s linear infinite;}
+.btn-main::before{content:'';position:absolute;top:-50%;left:-60%;width:40%;height:200%;
+  background:rgba(255,255,255,.22);transform:skewX(-20deg);
+  animation:shimmer 3s ease infinite;}
+@keyframes shimmer{0%{left:-60%;opacity:0}20%{opacity:1}40%{left:130%;opacity:0}100%{left:130%;opacity:0}}
+@keyframes shine{0%{background-position:0 center}100%{background-position:200% center}}
+.btn-main:hover{transform:translateY(-3px) scale(1.02);
+  box-shadow:0 16px 48px rgba(212,144,10,.55);}
+.btn-ghost{display:inline-flex;align-items:center;gap:7px;
+  color:rgba(255,255,255,.5);font-size:14px;font-weight:600;
+  text-decoration:none;transition:all .3s;width:fit-content;
+  padding:9px 18px;border-radius:8px;border:1px solid rgba(255,255,255,.15);}
+.btn-ghost:hover{color:var(--orc);border-color:rgba(240,168,32,.4);
+  background:rgba(240,168,32,.05);}
+.hero-note{font-size:12px;color:rgba(255,255,255,.3);
+  display:flex;align-items:center;gap:5px;margin-top:6px;}
+
+/* BOOK MOCKUP */
+.book-wrap{position:relative;}
+.book{background:linear-gradient(160deg,var(--v) 0%,#0d0820 100%);
+  border-radius:4px 16px 16px 4px;padding:32px 26px;
+  box-shadow:-8px 8px 0 rgba(0,0,0,.5),0 32px 80px rgba(0,0,0,.6),
+             inset 4px 0 0 rgba(255,255,255,.03);
+  position:relative;overflow:hidden;min-height:340px;display:flex;
+  flex-direction:column;}
+.book::before{content:'';position:absolute;top:0;left:0;right:0;
+  height:4px;background:linear-gradient(90deg,var(--or),var(--orc));}
+.book-badge{display:inline-block;background:var(--or);color:var(--n);
+  font-size:8px;font-weight:800;letter-spacing:1.5px;padding:4px 10px;
+  border-radius:4px;text-transform:uppercase;margin-bottom:18px;width:fit-content;
+  position:relative;z-index:1;}
+.book-icon{font-size:38px;margin-bottom:14px;position:relative;z-index:1;}
+.book-title{font-family:'Playfair Display',serif;font-size:21px;font-weight:900;
+  color:#fff;line-height:1.2;margin-bottom:6px;position:relative;z-index:1;}
+.book-sub{font-size:11px;color:var(--orc);font-weight:700;
+  position:relative;z-index:1;}
+.book-lines{margin-top:auto;display:flex;flex-direction:column;gap:5px;
+  position:relative;z-index:1;}
+.bl{height:5px;border-radius:3px;background:rgba(255,255,255,.1);}
+.bl.g{background:rgba(212,144,10,.28);width:72%;}
+.bl.s{width:52%;}
+.book-pills{display:flex;flex-wrap:wrap;gap:5px;margin-top:12px;
+  position:relative;z-index:1;}
+.book-pill{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);
+  border-radius:100px;padding:3px 9px;font-size:8px;color:rgba(255,255,255,.6);
+  font-weight:600;}
+.book-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px;}
+.bs{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);
+  border-radius:10px;padding:10px 6px;text-align:center;}
+.bs-n{font-family:'Space Mono',monospace;font-size:22px;font-weight:700;
+  color:var(--orc);line-height:1;display:block;}
+.bs-l{font-size:9px;color:rgba(255,255,255,.4);margin-top:3px;}
+.float-badge{position:absolute;top:-14px;right:-14px;background:var(--r);
+  color:#fff;font-size:9.5px;font-weight:800;padding:8px 12px;border-radius:10px;
+  box-shadow:0 8px 24px rgba(192,57,43,.4);text-align:center;line-height:1.4;
+  animation:wobble 3s 2s ease infinite;}
+@keyframes wobble{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
+
+/* SECTIONS */
+.container{max-width:1100px;margin:0 auto;padding:0 20px;}
+section{padding:80px 20px;}
+.reveal{opacity:0;transform:translateY(26px);
+  transition:opacity .6s ease,transform .6s ease;}
+.reveal.in{opacity:1;transform:translateY(0);}
+.eyebrow{display:block;font-size:11px;font-weight:800;letter-spacing:2.5px;
+  text-transform:uppercase;color:var(--v);border-left:3px solid var(--or);
+  padding-left:12px;margin-bottom:14px;}
+.sec-title{font-family:'Playfair Display',serif;
+  font-size:clamp(26px,3.5vw,44px);font-weight:900;line-height:1.15;
+  color:var(--n);margin-bottom:14px;}
+.sec-title em{font-style:italic;color:var(--v);}
+.sec-sub{font-size:16px;color:var(--gr);line-height:1.75;max-width:600px;}
+
+/* PROBLÈME */
+.prob{background:var(--n);}
+.prob .sec-title{color:#fff;}
+.prob .sec-sub{color:rgba(255,255,255,.55);}
+.prob .eyebrow{color:var(--orc);border-color:var(--or);}
+.prob-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:18px;margin-top:48px;}
+.prob-card{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);
+  border-radius:14px;padding:26px;transition:border-color .3s,background .3s;}
+.prob-card:hover{border-color:rgba(212,144,10,.28);background:rgba(255,255,255,.05);}
+.prob-icon{font-size:28px;margin-bottom:12px;}
+.prob-title{font-weight:700;font-size:15px;color:#fff;margin-bottom:8px;}
+.prob-text{font-size:13.5px;color:rgba(255,255,255,.5);line-height:1.7;}
+.prob-pivot{margin-top:52px;background:linear-gradient(135deg,rgba(45,27,105,.25),
+  rgba(212,144,10,.08));border:1px solid rgba(212,144,10,.2);border-radius:18px;
+  padding:40px;text-align:center;}
+.prob-pivot p{font-family:'Playfair Display',serif;
+  font-size:clamp(17px,2.5vw,26px);color:#fff;line-height:1.55;font-weight:700;}
+.prob-pivot p em{color:var(--orc);font-style:italic;}
+
+/* CONTENU */
+.content-sec{background:var(--gc);}
+.modules-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));
+  gap:16px;margin-top:48px;}
+.mod-card{background:var(--w);border-radius:16px;overflow:hidden;
+  border:1px solid #E8E5F5;box-shadow:0 2px 14px rgba(45,27,105,.05);
+  transition:transform .3s,box-shadow .3s;}
+.mod-card:hover{transform:translateY(-5px);box-shadow:0 12px 40px rgba(45,27,105,.1);}
+.mod-head{background:linear-gradient(135deg,var(--v),var(--vc));
+  padding:16px 20px;display:flex;align-items:center;gap:12px;}
+.mod-num{font-family:'Space Mono',monospace;font-size:11px;font-weight:700;
+  color:var(--orc);background:rgba(0,0,0,.2);padding:3px 9px;
+  border-radius:5px;flex-shrink:0;}
+.mod-ht{font-size:14.5px;font-weight:700;color:#fff;}
+.mod-body{padding:16px 20px;}
+.mod-item{display:flex;gap:9px;align-items:flex-start;padding:7px 0;
+  border-bottom:1px solid #F0EEF8;font-size:13.5px;color:#3A3A5C;line-height:1.5;}
+.mod-item:last-child{border-bottom:none;}
+.mod-item::before{content:'✓';color:var(--v);font-weight:800;font-size:12px;
+  flex-shrink:0;margin-top:1px;}
+.bonus-banner{background:var(--n);border-radius:18px;padding:36px;margin-top:28px;
+  display:flex;gap:28px;align-items:center;flex-wrap:wrap;
+  border:1px solid rgba(212,144,10,.2);}
+.bb-icon{width:72px;height:72px;background:linear-gradient(135deg,var(--or),var(--orc));
+  border-radius:18px;display:flex;align-items:center;justify-content:center;
+  font-size:34px;flex-shrink:0;}
+.bb-info{flex:1;min-width:200px;}
+.bb-lbl{font-size:10px;font-weight:800;letter-spacing:2px;text-transform:uppercase;
+  color:var(--orc);margin-bottom:6px;}
+.bb-title{font-size:19px;font-weight:800;color:#fff;margin-bottom:6px;}
+.bb-desc{font-size:13.5px;color:rgba(255,255,255,.55);line-height:1.65;}
+.bb-pills{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px;}
+.bb-pill{background:rgba(212,144,10,.12);border:1px solid rgba(212,144,10,.28);
+  color:var(--orc);font-size:11px;font-weight:700;padding:3px 11px;border-radius:100px;}
+
+/* CHIFFRES */
+.nums-sec{background:linear-gradient(160deg,var(--v) 0%,#0d0820 100%);
+  color:#fff;text-align:center;}
+.nums-sec .sec-title{color:#fff;}
+.nums-sec .sec-sub{color:rgba(255,255,255,.6);margin:0 auto;}
+.nums-sec .eyebrow{color:var(--orc);border-color:var(--or);
+  display:inline-block;text-align:left;}
+.nums-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:18px;margin-top:48px;}
+.num-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);
+  border-radius:14px;padding:28px 18px;transition:background .3s;}
+.num-card:hover{background:rgba(255,255,255,.1);}
+.num-val{font-family:'Space Mono',monospace;font-size:44px;font-weight:700;
+  color:var(--orc);line-height:1;margin-bottom:8px;display:block;}
+.num-lbl{font-size:13.5px;color:rgba(255,255,255,.6);line-height:1.5;}
+.num-sub{font-size:11px;color:rgba(255,255,255,.3);margin-top:4px;}
+
+/* PROFILS */
+.profils-sec{background:var(--w);}
+.profils-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:18px;margin-top:48px;}
+.profil-card{border-radius:16px;overflow:hidden;border:2px solid #E8E5F5;
+  transition:all .3s;}
+.profil-card:hover{transform:translateY(-5px);box-shadow:0 14px 40px rgba(45,27,105,.1);}
+.pc-head{padding:18px 20px;display:flex;align-items:center;gap:12px;}
+.pc-emoji{font-size:26px;}
+.pc-name{font-weight:800;font-size:15px;color:#fff;}
+.pc-sub{font-size:11px;color:rgba(255,255,255,.7);margin-top:2px;}
+.pc-body{padding:16px 20px;background:var(--gc);}
+.pc-desc{font-size:13px;color:var(--gr);line-height:1.6;
+  font-style:italic;margin-bottom:12px;}
+.pc-tip{display:flex;gap:8px;align-items:flex-start;font-size:12.5px;
+  color:var(--n);line-height:1.5;padding:5px 0;border-bottom:1px solid #E8E5F5;}
+.pc-tip:last-child{border-bottom:none;}
+.pc-tip::before{content:'→';color:var(--v);font-weight:700;flex-shrink:0;}
+
+/* TÉMOIGNAGES */
+.tems-sec{background:var(--gc);}
+.tems-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));
+  gap:20px;margin-top:48px;}
+.tem{background:var(--w);border-radius:18px;padding:28px;
+  border:1px solid #E8E5F5;position:relative;overflow:hidden;}
+.tem::after{content:'"';position:absolute;top:-8px;right:14px;
+  font-family:'Playfair Display',serif;font-size:90px;
+  color:rgba(45,27,105,.06);line-height:1;pointer-events:none;}
+.tem-profile{display:flex;gap:12px;align-items:center;margin-bottom:16px;}
+.tem-av{width:48px;height:48px;border-radius:50%;display:flex;
+  align-items:center;justify-content:center;font-size:16px;
+  font-weight:800;color:#fff;flex-shrink:0;}
+.tem-name{font-weight:800;font-size:15px;color:var(--n);}
+.tem-role{font-size:11.5px;color:var(--gr);}
+.tem-loc{font-size:11px;color:var(--v);font-weight:700;}
+.tem-stars{color:var(--or);font-size:15px;margin-bottom:10px;}
+.tem-text{font-size:14px;color:#444;line-height:1.75;font-style:italic;}
+.tem-result{margin-top:14px;padding:8px 13px;background:var(--vp);
+  border-radius:7px;font-size:12px;font-weight:700;color:var(--v);
+  display:flex;align-items:center;gap:7px;}
+
+/* OFFRES */
+.offres-sec{background:var(--w);}
+.pricing-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));
+  gap:22px;margin-top:48px;max-width:760px;margin-left:auto;margin-right:auto;}
+.pc2{border-radius:22px;padding:34px 28px;border:2px solid #E8E5F5;
+  background:var(--w);position:relative;transition:transform .3s,box-shadow .3s;}
+.pc2:hover{transform:translateY(-6px);box-shadow:0 18px 50px rgba(45,27,105,.1);}
+.pc2.feat{border-color:var(--v);
+  background:linear-gradient(160deg,#f0eefb,var(--w));
+  box-shadow:0 6px 36px rgba(45,27,105,.12);}
+.pc2-badge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);
+  background:linear-gradient(135deg,var(--or),var(--orc));color:var(--n);
+  font-size:10px;font-weight:800;letter-spacing:1.5px;
+  padding:4px 14px;border-radius:100px;text-transform:uppercase;white-space:nowrap;}
+.pc2-name{font-size:11.5px;font-weight:800;letter-spacing:2px;
+  text-transform:uppercase;color:var(--gr);margin-bottom:10px;}
+.pc2-orig{font-size:13px;color:var(--gr);text-decoration:line-through;margin-bottom:3px;}
+.pc2-price{display:flex;align-items:baseline;gap:4px;margin-bottom:4px;}
+.pc2-amt{font-family:'Space Mono',monospace;font-size:44px;
+  font-weight:700;color:var(--n);line-height:1;}
+.pc2-cur{font-size:15px;font-weight:700;color:var(--gr);}
+.pc2-save{display:inline-block;background:var(--orp);color:#8B5E0A;
+  font-size:11px;font-weight:700;padding:2px 9px;border-radius:5px;margin-bottom:20px;}
+.pc2-div{height:1px;background:#E8E5F5;margin:16px 0;}
+.pc2-feats{display:flex;flex-direction:column;gap:10px;margin-bottom:24px;}
+.pc2-feat{display:flex;align-items:flex-start;gap:9px;font-size:13.5px;
+  color:#3A3A5C;line-height:1.5;}
+.pc2-feat .ck{color:var(--v);font-weight:800;font-size:13px;flex-shrink:0;margin-top:1px;}
+.pc2-feat.hl{font-weight:700;color:var(--n);}
+.btn-p{width:100%;display:flex;align-items:center;justify-content:center;
+  gap:7px;padding:16px 22px;border-radius:10px;border:none;cursor:pointer;
+  font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:15px;
+  text-decoration:none;transition:all .3s;position:relative;overflow:hidden;}
+.btn-p::before{content:'';position:absolute;top:-50%;left:-60%;width:40%;
+  height:200%;background:rgba(255,255,255,.2);transform:skewX(-20deg);
+  animation:shimmer 3.5s ease infinite;}
+.btn-p.vv{background:linear-gradient(135deg,var(--v),var(--vc));color:#fff;
+  box-shadow:0 8px 22px rgba(45,27,105,.28);}
+.btn-p.vv:hover{box-shadow:0 14px 36px rgba(45,27,105,.42);transform:translateY(-2px) scale(1.02);}
+.btn-p.oo{background:linear-gradient(135deg,var(--or),var(--orc),var(--or));
+  background-size:200% auto;color:var(--n);
+  box-shadow:0 8px 22px rgba(212,144,10,.3);
+  animation:shine 3s linear infinite;}
+.btn-p.oo:hover{box-shadow:0 16px 40px rgba(212,144,10,.48);transform:translateY(-3px) scale(1.02);}
+.pay-icons{display:flex;justify-content:center;gap:7px;margin-top:12px;flex-wrap:wrap;}
+.pay-pill{background:var(--gc);border:1px solid #E8E5F5;border-radius:6px;
+  padding:4px 11px;font-size:11px;font-weight:700;color:#555;}
+.pay-pill.wave{color:#0059AA;background:#EBF3FF;border-color:#CCDDF5;}
+.pay-pill.orange{color:#CC5500;background:#FFF2EA;border-color:#FFD9B8;}
+.pay-pill.mtn{color:#AA6600;background:#FFF8EE;border-color:#FFE5B0;}
+.timer-block{margin-top:36px;background:var(--n);border-radius:16px;
+  padding:26px 32px;display:flex;align-items:center;gap:20px;flex-wrap:wrap;
+  border:1px solid rgba(212,144,10,.18);}
+.timer-icon{font-size:36px;flex-shrink:0;}
+.timer-info{flex:1;min-width:160px;}
+.timer-title{font-size:16px;font-weight:800;color:#fff;margin-bottom:4px;}
+.timer-sub{font-size:12.5px;color:rgba(255,255,255,.5);line-height:1.6;}
+.timer-nums{display:flex;gap:8px;flex-shrink:0;}
+.tn-block{text-align:center;background:rgba(255,255,255,.06);
+  border-radius:8px;padding:7px 13px;min-width:50px;}
+.tn-num{font-family:'Space Mono',monospace;font-size:22px;font-weight:700;
+  color:var(--orc);line-height:1;display:block;}
+.tn-lbl{font-size:9px;color:rgba(255,255,255,.35);font-weight:700;
+  letter-spacing:1px;text-transform:uppercase;}
+
+/* FAQ */
+.faq-sec{background:var(--gc);}
+.faq-list{max-width:740px;margin:48px auto 0;display:flex;flex-direction:column;gap:9px;}
+.faq-item{background:var(--w);border-radius:11px;border:1px solid #E8E5F5;overflow:hidden;}
+.faq-item:hover{box-shadow:0 4px 14px rgba(45,27,105,.07);}
+.faq-q{width:100%;display:flex;align-items:center;justify-content:space-between;
+  gap:14px;padding:17px 20px;background:none;border:none;cursor:pointer;
+  font-family:'Plus Jakarta Sans',sans-serif;font-size:14px;font-weight:700;
+  color:var(--n);text-align:left;transition:color .2s;}
+.faq-q:hover{color:var(--v);}
+.faq-chev{width:25px;height:25px;border-radius:50%;background:var(--vp);
+  display:flex;align-items:center;justify-content:center;color:var(--v);
+  font-size:14px;flex-shrink:0;transition:transform .3s,background .2s;}
+.faq-item.open .faq-chev{transform:rotate(45deg);background:var(--v);color:#fff;}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease,padding .3s;
+  font-size:13.5px;color:var(--gr);line-height:1.8;padding:0 20px;}
+.faq-item.open .faq-a{max-height:260px;padding:0 20px 18px;}
+
+/* GARANTIE */
+.garantie{background:var(--v);text-align:center;padding:72px 20px;color:#fff;}
+.g-icon{width:76px;height:76px;border-radius:50%;
+  background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.25);
+  display:flex;align-items:center;justify-content:center;
+  font-size:36px;margin:0 auto 20px;}
+.g-title{font-family:'Playfair Display',serif;
+  font-size:clamp(22px,3vw,36px);font-weight:900;margin-bottom:12px;}
+.g-text{font-size:15.5px;color:rgba(255,255,255,.78);
+  max-width:520px;margin:0 auto;line-height:1.75;}
+
+/* FINAL CTA */
+.final{background:linear-gradient(160deg,var(--n) 0%,#1a0d3d 100%);
+  text-align:center;padding:100px 20px;position:relative;overflow:hidden;}
+.final::before{content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse at 50% 100%,rgba(45,27,105,.4) 0%,transparent 60%);}
+.final-title{font-family:'Playfair Display',serif;
+  font-size:clamp(26px,5vw,52px);font-weight:900;color:#fff;margin-bottom:18px;
+  position:relative;}
+.final-title span{color:var(--orc);}
+.final-sub{font-size:16.5px;color:rgba(255,255,255,.65);
+  max-width:520px;margin:0 auto 44px;line-height:1.7;position:relative;}
+.final-btns{display:flex;flex-direction:column;align-items:center;
+  gap:13px;position:relative;}
+.final-note{font-size:12px;color:rgba(255,255,255,.3);margin-top:8px;
+  display:flex;align-items:center;gap:5px;justify-content:center;}
+
+/* FOOTER */
+footer{background:var(--n);padding:30px 20px;text-align:center;
+  color:rgba(255,255,255,.35);font-size:12px;
+  border-top:1px solid rgba(255,255,255,.05);}
+footer strong{color:var(--orc);}
+.f-links{display:flex;justify-content:center;gap:22px;
+  margin-top:11px;flex-wrap:wrap;}
+.f-links a{color:rgba(255,255,255,.3);text-decoration:none;font-size:11.5px;
+  transition:color .2s;}
+.f-links a:hover{color:var(--orc);}
+
+/* STICKY MOBILE */
+.sticky-mob{display:none;position:fixed;bottom:0;left:0;right:0;
+  background:var(--n);padding:13px 16px;border-top:2px solid var(--or);
+  z-index:99;align-items:center;gap:11px;}
+.sticky-mob strong{display:block;color:#fff;font-size:13px;}
+.sticky-mob span{color:var(--orc);font-size:11px;font-weight:600;}
+@media(max-width:640px){.sticky-mob{display:flex;}}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .hero-inner{grid-template-columns:1fr;}
+  .hero{padding:36px 20px 50px;}
+  .book-wrap{display:none;}
+  .hero-mobile-book{display:block;margin:18px 0 8px;max-width:220px;}
+}
+@media(min-width:901px){.hero-mobile-book{display:none;}}
+@media(max-width:640px){
+  .hero{padding:24px 16px 36px;}
+  .hero-eyebrow{margin-bottom:14px;font-size:10px;}
+  .hero-title{margin-bottom:12px;}
+}
+</style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="dot"></div>
+  <span>🎁 Offre de lancement — Les <strong>50 premiers acheteurs</strong> reçoivent le Bonus Plan 90 jours gratuitement · <strong>Durée limitée</strong></span>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="hero-eyebrow">💜 Formation Mindset Financier 2026</div>
+      <h1 class="hero-title">
+        Ton argent disparaît.<br/>
+        Ce n'est pas ta faute.<br/>
+        <em>Mais c'est ton problème à résoudre.</em>
+      </h1>
+
+      <!-- Mockup mobile — entre titre et sous-titre -->
+      <div class="hero-mobile-book">
+        <div style="position:relative;display:inline-block;">
+          <div class="float-badge" style="position:absolute;top:-12px;right:-10px;z-index:2;">BONUS<br/>Plan 90j 📅</div>
+          <div class="book">
+            <div class="book-badge">Formation 2026</div>
+            <div class="book-icon">💜</div>
+            <div class="book-title">L'Argent sans Honte</div>
+            <div class="book-sub">Learn and Earn — Digital Solution</div>
+            <div class="book-lines">
+              <div class="bl g"></div><div class="bl"></div><div class="bl s"></div>
+            </div>
+            <div class="book-pills">
+              <div class="book-pill">Pression familiale</div>
+              <div class="book-pill">7 biais</div>
+              <div class="book-pill">Plan 90j</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="hero-sub">
+        La pression familiale, la culpabilité de réussir, les dépenses impulsives, la peur d'investir — ce sont des <strong>blocages psychologiques et culturels</strong> que personne ne t'a appris à dépasser. Cette formation change ça.
+      </p>
+      <div class="hero-proof">
+        <div class="hp-item"><div class="hp-tick">✓</div> 22 pages de contenu concret</div>
+        <div class="hp-item"><div class="hp-tick">✓</div> 6 modules progressifs</div>
+        <div class="hp-item"><div class="hp-tick">✓</div> Quiz profil + 4 portraits africains</div>
+        <div class="hp-item"><div class="hp-tick">✓</div> Garanti 7 jours</div>
+      </div>
+      <div class="hero-cta">
+        <a href="#offres" class="btn-main">💜 Je veux changer mon rapport à l'argent</a>
+        <a href="#contenu" class="btn-ghost">↓ Voir ce qu'il y a dedans</a>
+        <p class="hero-note">🔒 Paiement sécurisé · Livraison instantanée · Remboursé si insatisfait</p>
+      </div>
+    </div>
+    <div class="book-wrap">
+      <div class="book">
+        <div class="book-badge">Formation 2026</div>
+        <div class="book-icon">💜</div>
+        <div class="book-title">L'Argent<br/>sans Honte</div>
+        <div class="book-sub">Learn and Earn — Digital Solution</div>
+        <div class="book-lines">
+          <div class="bl g"></div><div class="bl"></div>
+          <div class="bl s"></div><div class="bl g"></div><div class="bl"></div>
+        </div>
+        <div class="book-pills">
+          <div class="book-pill">Pression familiale</div>
+          <div class="book-pill">Culpabilité</div>
+          <div class="book-pill">7 biais</div>
+          <div class="book-pill">Plan 90j</div>
+        </div>
+      </div>
+      <div class="book-stats">
+        <div class="bs"><span class="bs-n">22</span><div class="bs-l">Pages</div></div>
+        <div class="bs"><span class="bs-n">6</span><div class="bs-l">Modules</div></div>
+        <div class="bs"><span class="bs-n">4</span><div class="bs-l">Profils</div></div>
+      </div>
+      <div class="float-badge">BONUS<br/>Plan 90j<br/>📅</div>
+    </div>
+  </div>
+
+</section>
+
+<!-- PROBLÈME -->
+<section class="prob">
+  <div class="container">
+    <div class="reveal">
+      <div class="eyebrow" style="color:var(--orc);border-color:var(--or);">Le vrai problème</div>
+      <h2 class="sec-title" style="color:#fff;">Tu travailles dur.<br/>Mais ton argent ne reste jamais.</h2>
+      <p class="sec-sub">Et au fond de toi, tu sais que ce n'est pas juste une question de revenus.</p>
+    </div>
+    <div class="prob-grid reveal">
+      <div class="prob-card">
+        <div class="prob-icon">📱</div>
+        <div class="prob-title">Le téléphone sonne le soir du salaire</div>
+        <div class="prob-text">Ta mère, ton cousin, un ami d'enfance. Il faut donner, encore. Et tu donnes — même quand tu ne peux pas. Parce que refuser, c'est trahir.</div>
+      </div>
+      <div class="prob-card">
+        <div class="prob-icon">🏃</div>
+        <div class="prob-title">L'argent brûle dans tes mains</div>
+        <div class="prob-text">Dès que tu reçois, tu dépenses. Comme si garder de l'argent était dangereux. Comme si tu n'avais pas le droit d'en avoir.</div>
+      </div>
+      <div class="prob-card">
+        <div class="prob-icon">😶</div>
+        <div class="prob-title">Tu n'oses pas investir</div>
+        <div class="prob-text">«Et si je perds tout ?» Alors tu attends le moment parfait. Et pendant ce temps, l'inflation mange silencieusement ce que tu as mis de côté.</div>
+      </div>
+      <div class="prob-card">
+        <div class="prob-icon">🎭</div>
+        <div class="prob-title">Tu dépenses pour paraître</div>
+        <div class="prob-text">Le téléphone, la voiture, la fête. Pas parce que tu veux vraiment — mais parce que les autres regardent. Et qu'on t'a appris que ça compte.</div>
+      </div>
+    </div>
+    <div class="prob-pivot reveal">
+      <p>Ce n'est pas un manque de volonté. Ce n'est pas de la malchance.<br/>
+      C'est que <em>personne ne t'a appris à te libérer de ces blocages.</em><br/>Cette formation change ça.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTENU -->
+<section class="content-sec" id="contenu">
+  <div class="container">
+    <div class="reveal" style="text-align:center;">
+      <div class="eyebrow" style="display:inline-block;text-align:left;">Ce que tu reçois</div>
+      <h2 class="sec-title">Une formation complète.<br/><em>Du concret. De l'humain.</em></h2>
+      <p class="sec-sub" style="margin:0 auto;">22 pages rédigées pour l'Africain qui veut comprendre et transformer son rapport à l'argent — pas pour un psychologue, pour toi.</p>
+    </div>
+    <div class="modules-grid reveal">
+      <div class="mod-card">
+        <div class="mod-head"><div class="mod-num">01</div><div class="mod-ht">Ton rapport à l'argent vient de ton enfance</div></div>
+        <div class="mod-body">
+          <div class="mod-item">Ce que tes parents t'ont appris sans le savoir</div>
+          <div class="mod-item">Les 4 croyances limitantes les plus courantes en Afrique</div>
+          <div class="mod-item">«L'argent c'est sale» — d'où vient cette idée</div>
+          <div class="mod-item">Exercice : identifie ton script financier hérité</div>
+        </div>
+      </div>
+      <div class="mod-card">
+        <div class="mod-head"><div class="mod-num">02</div><div class="mod-ht">La pression familiale</div></div>
+        <div class="mod-body">
+          <div class="mod-item">Pourquoi tu donnes même quand tu ne peux pas</div>
+          <div class="mod-item">Générosité choisie vs servitude financière</div>
+          <div class="mod-item">5 étapes pour dire non sans trahir ta famille</div>
+          <div class="mod-item">Scripts exacts pour les 5 phrases que tu entends</div>
+        </div>
+      </div>
+      <div class="mod-card">
+        <div class="mod-head"><div class="mod-num">03</div><div class="mod-ht">La culpabilité de réussir</div></div>
+        <div class="mod-body">
+          <div class="mod-item">Le sabotage inconscient — comment tu te sabotes</div>
+          <div class="mod-item">Le syndrome de l'imposteur version africaine</div>
+          <div class="mod-item">La pyramide de la construction financière saine</div>
+          <div class="mod-item">Réussir sans se sentir coupable — est-ce possible ?</div>
+        </div>
+      </div>
+      <div class="mod-card">
+        <div class="mod-head"><div class="mod-num">04</div><div class="mod-ht">Les 7 biais qui te font perdre</div></div>
+        <div class="mod-body">
+          <div class="mod-item">L'achat ostentatoire, la mentalité de rareté</div>
+          <div class="mod-item">L'argent brûlant, la peur d'investir</div>
+          <div class="mod-item">Le piège des cérémonies, la comparaison sociale</div>
+          <div class="mod-item">La pensée magique — la plus dangereuse de toutes</div>
+        </div>
+      </div>
+      <div class="mod-card">
+        <div class="mod-head"><div class="mod-num">05</div><div class="mod-ht">Construire une nouvelle relation</div></div>
+        <div class="mod-body">
+          <div class="mod-item">Redéfinir ce que l'argent signifie vraiment pour toi</div>
+          <div class="mod-item">5 règles financières adaptées au contexte africain</div>
+          <div class="mod-item">Comment parler d'argent en famille sans conflit</div>
+          <div class="mod-item">La tontine : comment l'utiliser intelligemment</div>
+        </div>
+      </div>
+      <div class="mod-card">
+        <div class="mod-head"><div class="mod-num">+</div><div class="mod-ht">Sections exclusives</div></div>
+        <div class="mod-body">
+          <div class="mod-item">Quiz — Quel est ton profil financier ? (4 profils)</div>
+          <div class="mod-item">4 portraits africains réels avec transformation</div>
+          <div class="mod-item">Scripts de conversations difficiles sur l'argent</div>
+          <div class="mod-item">Plan 90 jours semaine par semaine détaillé</div>
+        </div>
+      </div>
+    </div>
+    <div class="bonus-banner reveal">
+      <div class="bb-icon">📅</div>
+      <div class="bb-info">
+        <div class="bb-lbl">Bonus inclus</div>
+        <div class="bb-title">15 Affirmations + 10 Livres recommandés</div>
+        <div class="bb-desc">15 affirmations financières calibrées pour la réalité africaine à lire chaque matin. Plus une liste des 10 livres essentiels sur la psychologie de l'argent — du plus accessible au plus transformateur.</div>
+        <div class="bb-pills">
+          <span class="bb-pill">💜 15 Affirmations</span>
+          <span class="bb-pill">📚 10 Livres</span>
+          <span class="bb-pill">📅 Plan 90 jours</span>
+          <span class="bb-pill">💬 Scripts conversations</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CHIFFRES -->
+<section class="nums-sec">
+  <div class="container">
+    <div class="reveal" style="text-align:center;">
+      <div class="eyebrow">Les chiffres</div>
+      <h2 class="sec-title">La psychologie de l'argent,<br/><em>ça se mesure.</em></h2>
+      <p class="sec-sub">Des données réelles sur les blocages financiers en Afrique francophone.</p>
+    </div>
+    <div class="nums-grid reveal">
+      <div class="num-card">
+        <span class="num-val">73%</span>
+        <div class="num-lbl">Des Africains citent la pression familiale comme principal frein à l'épargne</div>
+        <div class="num-sub">Source : études épargne Afrique subsaharienne</div>
+      </div>
+      <div class="num-card">
+        <span class="num-val">7</span>
+        <div class="num-lbl">Biais psychologiques identifiés qui sapent les finances en Afrique</div>
+        <div class="num-sub">Détaillés et analysés dans le Module 4</div>
+      </div>
+      <div class="num-card">
+        <span class="num-val">90j</span>
+        <div class="num-lbl">Le délai nécessaire pour ancrer une nouvelle habitude financière</div>
+        <div class="num-sub">Plan semaine par semaine inclus</div>
+      </div>
+      <div class="num-card">
+        <span class="num-val">4</span>
+        <div class="num-lbl">Profils financiers africains — lequel es-tu ? Découvre-le dans le quiz</div>
+        <div class="num-sub">Conseils personnalisés pour chaque profil</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROFILS -->
+<section class="profils-sec">
+  <div class="container">
+    <div class="reveal" style="text-align:center;">
+      <div class="eyebrow" style="display:inline-block;text-align:left;">Quiz inclus dans la formation</div>
+      <h2 class="sec-title">Lequel de ces 4 profils<br/><em>te ressemble le plus ?</em></h2>
+      <p class="sec-sub" style="margin:0 auto;">Chaque profil a ses blocages spécifiques et ses solutions concrètes. La formation t'aide à identifier le tien et à passer à l'action.</p>
+    </div>
+    <div class="profils-grid reveal">
+      <div class="profil-card" style="border-color:#C0392B20;">
+        <div class="pc-head" style="background:var(--r);">
+          <div class="pc-emoji">🤲</div>
+          <div>
+            <div class="pc-name">Le Généreux Compulsif</div>
+            <div class="pc-sub">Majorité de A au quiz</div>
+          </div>
+        </div>
+        <div class="pc-body">
+          <div class="pc-desc">Tu donnes avant de te payer toi-même. La pression familiale est ton principal frein financier.</div>
+          <div class="pc-tip">Créer une enveloppe famille fixe et t'y tenir</div>
+          <div class="pc-tip">Apprendre à dire non avec bienveillance</div>
+          <div class="pc-tip">Comprendre que tu aides mieux si tu es stable</div>
+        </div>
+      </div>
+      <div class="profil-card" style="border-color:#D4900A20;">
+        <div class="pc-head" style="background:var(--or);">
+          <div class="pc-emoji">💸</div>
+          <div>
+            <div class="pc-name">Le Dépensier Émotionnel</div>
+            <div class="pc-sub">Majorité de B au quiz</div>
+          </div>
+        </div>
+        <div class="pc-body">
+          <div class="pc-desc">Tu dépenses pour te faire plaisir ou pour être vu. L'achat ostentatoire est ton piège.</div>
+          <div class="pc-tip">La règle des 48h avant tout achat non essentiel</div>
+          <div class="pc-tip">Identifier tes déclencheurs émotionnels</div>
+          <div class="pc-tip">Remplacer les achats plaisir par des investissements</div>
+        </div>
+      </div>
+      <div class="profil-card" style="border-color:#2471A320;">
+        <div class="pc-head" style="background:var(--v);">
+          <div class="pc-emoji">😨</div>
+          <div>
+            <div class="pc-name">Le Paralysé par la Peur</div>
+            <div class="pc-sub">Majorité de C au quiz</div>
+          </div>
+        </div>
+        <div class="pc-body">
+          <div class="pc-desc">Tu as peur de manquer, d'investir, de perdre. La mentalité de rareté te bloque.</div>
+          <div class="pc-tip">Commencer par un tout petit investissement sûr</div>
+          <div class="pc-tip">Rejoindre une tontine pour l'épargne collective</div>
+          <div class="pc-tip">Lire La Psychologie de l'Argent en priorité</div>
+        </div>
+      </div>
+      <div class="profil-card" style="border-color:#1A7A4A20;">
+        <div class="pc-head" style="background:var(--g);">
+          <div class="pc-emoji">🏗️</div>
+          <div>
+            <div class="pc-name">Le Bâtisseur</div>
+            <div class="pc-sub">Majorité de D au quiz</div>
+          </div>
+        </div>
+        <div class="pc-body">
+          <div class="pc-desc">Tu as déjà un bon mindset financier. Ton défi : scaler et diversifier intelligemment.</div>
+          <div class="pc-tip">Définir un objectif financier à 3 ans ambitieux</div>
+          <div class="pc-tip">Explorer les options d'investissement en Afrique</div>
+          <div class="pc-tip">Partager tes connaissances — enseigner ancre les acquis</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TÉMOIGNAGES -->
+<section class="tems-sec">
+  <div class="container">
+    <div class="reveal" style="text-align:center;">
+      <div class="eyebrow" style="display:inline-block;text-align:left;">Ils ont sauté le pas</div>
+      <h2 class="sec-title">Des Africains <em>comme toi.</em><br/>Des résultats bien réels.</h2>
+    </div>
+    <div class="tems-grid reveal">
+      <div class="tem">
+        <div class="tem-profile">
+          <div class="tem-av" style="background:#1A7A4A;">KM</div>
+          <div>
+            <div class="tem-name">Kofi M.</div>
+            <div class="tem-role">Comptable, investisseur</div>
+            <div class="tem-loc">📍 Abidjan, Côte d'Ivoire</div>
+          </div>
+        </div>
+        <div class="tem-stars">★★★★★</div>
+        <div class="tem-text">«Je donnais tout mon salaire à ma famille élargie dès le 1er du mois. Rien ne restait. Cette formation m'a donné les mots pour expliquer pourquoi je devais changer, et les outils pour le faire sans perdre ma famille.»</div>
+        <div class="tem-result">💰 Épargne 200 000 FCFA en 6 mois · Premier investissement lancé</div>
+      </div>
+      <div class="tem">
+        <div class="tem-profile">
+          <div class="tem-av" style="background:#D4900A;">MD</div>
+          <div>
+            <div class="tem-name">Mariama D.</div>
+            <div class="tem-role">Commerçante en ligne</div>
+            <div class="tem-loc">📍 Dakar, Sénégal</div>
+          </div>
+        </div>
+        <div class="tem-stars">★★★★★</div>
+        <div class="tem-text">«Je savais que je dépensais trop mais je ne comprenais pas pourquoi je n'arrivais pas à m'arrêter. Le module sur les biais psychologiques a tout expliqué. La règle des 48h a changé ma vie.»</div>
+        <div class="tem-result">📈 Dépenses impulsives réduites de 70% · Fonds d'urgence constitué</div>
+      </div>
+      <div class="tem">
+        <div class="tem-profile">
+          <div class="tem-av" style="background:#2D1B69;">SO</div>
+          <div>
+            <div class="tem-name">Seydou O.</div>
+            <div class="tem-role">Fonctionnaire</div>
+            <div class="tem-loc">📍 Ouagadougou, Burkina Faso</div>
+          </div>
+        </div>
+        <div class="tem-stars">★★★★★</div>
+        <div class="tem-text">«J'avais peur d'investir depuis des années. Cette formation m'a aidé à comprendre que c'était de la peur de manquer héritée de mon enfance — pas une réalité. J'ai investi pour la première fois à 41 ans.»</div>
+        <div class="tem-result">🌾 ROI 130% sur premier cycle avicole · Recommencé avec le double</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OFFRES -->
+<section class="offres-sec" id="offres">
+  <div class="container">
+    <div class="reveal" style="text-align:center;">
+      <div class="eyebrow" style="display:inline-block;text-align:left;">Choisir ton offre</div>
+      <h2 class="sec-title">Un investissement en toi.<br/><em>Une seule fois.</em></h2>
+      <p class="sec-sub" style="margin:0 auto;">Moins cher qu'un repas au restaurant. Une transformation qui dure toute une vie.</p>
+    </div>
+    <div class="pricing-grid reveal">
+      <div class="pc2">
+        <div class="pc2-name">Standard</div>
+        <div class="pc2-orig">8 000 FCFA</div>
+        <div class="pc2-price"><span class="pc2-amt">4 500</span><span class="pc2-cur">FCFA</span></div>
+        <div class="pc2-save">Économise 3 500 FCFA</div>
+        <div class="pc2-div"></div>
+        <div class="pc2-feats">
+          <div class="pc2-feat hl"><span class="ck">✓</span> Formation complète PDF — 22 pages</div>
+          <div class="pc2-feat"><span class="ck">✓</span> 6 modules progressifs</div>
+          <div class="pc2-feat"><span class="ck">✓</span> Quiz — Quel est ton profil financier ?</div>
+          <div class="pc2-feat"><span class="ck">✓</span> 4 portraits africains réels</div>
+          <div class="pc2-feat"><span class="ck">✓</span> Scripts conversations difficiles</div>
+          <div class="pc2-feat"><span class="ck">✓</span> Plan 90 jours semaine par semaine</div>
+          <div class="pc2-feat"><span class="ck">✓</span> Livraison instantanée</div>
+        </div>
+        <a href="https://shop.learn-and-earn.site/prd_643rnt0w" class="btn-p vv">Prendre le Standard →</a>
+        <div class="pay-icons">
+          <span class="pay-pill wave">Wave</span>
+          <span class="pay-pill orange">Orange Money</span>
+          <span class="pay-pill mtn">MTN Money</span>
+        </div>
+      </div>
+      <div class="pc2 feat">
+        <div class="pc2-badge">⭐ Le plus complet</div>
+        <div class="pc2-name">Premium</div>
+        <div class="pc2-orig">14 000 FCFA</div>
+        <div class="pc2-price"><span class="pc2-amt">9 500</span><span class="pc2-cur">FCFA</span></div>
+        <div class="pc2-save">Économise 4 500 FCFA</div>
+        <div class="pc2-div"></div>
+        <div class="pc2-feats">
+          <div class="pc2-feat hl"><span class="ck">✓</span> Formation complète PDF — 22 pages</div>
+          <div class="pc2-feat"><span class="ck">✓</span> 6 modules progressifs</div>
+          <div class="pc2-feat"><span class="ck">✓</span> Quiz profil financier complet</div>
+          <div class="pc2-feat"><span class="ck">✓</span> 4 portraits africains réels</div>
+          <div class="pc2-feat"><span class="ck">✓</span> Scripts conversations difficiles</div>
+          <div class="pc2-feat"><span class="ck">✓</span> Plan 90 jours semaine par semaine</div>
+          <div class="pc2-feat hl"><span class="ck">✓</span> 15 Affirmations financières africaines 💜</div>
+          <div class="pc2-feat hl"><span class="ck">✓</span> 10 Livres recommandés avec résumés 📚</div>
+          <div class="pc2-feat"><span class="ck">✓</span> Livraison instantanée</div>
+        </div>
+        <a href="https://shop.learn-and-earn.site/prd_iacii38i/checkout" class="btn-p oo">💜 Prendre le Premium →</a>
+        <div class="pay-icons">
+          <span class="pay-pill wave">Wave</span>
+          <span class="pay-pill orange">Orange Money</span>
+          <span class="pay-pill mtn">MTN Money</span>
+        </div>
+      </div>
+    </div>
+    <div class="timer-block reveal">
+      <div class="timer-icon">🎁</div>
+      <div class="timer-info">
+        <div class="timer-title">50 premiers acheteurs — Offre spéciale lancement</div>
+        <div class="timer-sub">Standard ET Premium : les 50 premiers reçoivent gratuitement <strong style="color:var(--orc);">le Bonus Plan 90 jours enrichi</strong> avec suivi semaine par semaine. Après ça, vendu séparément.</div>
+      </div>
+      <div class="timer-nums">
+        <div class="tn-block"><span class="tn-num" id="th">71</span><div class="tn-lbl">Heures</div></div>
+        <div class="tn-block"><span class="tn-num" id="tm">59</span><div class="tn-lbl">Min</div></div>
+        <div class="tn-block"><span class="tn-num" id="ts">59</span><div class="tn-lbl">Sec</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-sec">
+  <div class="container">
+    <div class="reveal" style="text-align:center;">
+      <div class="eyebrow" style="display:inline-block;text-align:left;">Questions fréquentes</div>
+      <h2 class="sec-title">Tu hésites encore ?<br/><em>Voilà les réponses.</em></h2>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Cette formation est-elle adaptée si je n'ai jamais fait de psychologie ?<div class="faq-chev">+</div></button>
+        <div class="faq-a">Absolument. Cette formation n'utilise aucun jargon psychologique. Elle parle de situations que tu vis au quotidien — la pression familiale, les dépenses impulsives, la peur d'investir — et t'explique pourquoi elles se produisent avec des mots simples et des exemples africains concrets.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Est-ce que ça va créer des conflits avec ma famille si j'applique ça ?<div class="faq-chev">+</div></button>
+        <div class="faq-a">Non. La formation inclut des scripts de conversation précis pour gérer les situations familiales difficiles sans conflit. L'objectif n'est pas de couper les liens — c'est de les transformer en relations plus saines et plus honnêtes. La plupart des gens constatent que leurs relations familiales s'améliorent quand ils posent des limites claires.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Quelle est la différence entre le Standard et le Premium ?<div class="faq-chev">+</div></button>
+        <div class="faq-a">Le Standard contient la formation complète de 22 pages avec les 6 modules, le quiz, les 4 portraits, les scripts et le plan 90 jours. Le Premium ajoute les 15 affirmations financières africaines à lire chaque matin et la liste des 10 livres essentiels avec des résumés. Pour 5 000 FCFA de plus, le Premium est clairement le meilleur investissement.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Comment vais-je recevoir la formation après paiement ?<div class="faq-chev">+</div></button>
+        <div class="faq-a">La livraison est instantanée. Dès confirmation de ton paiement, tu reçois le lien de téléchargement par WhatsApp ou email selon ce que tu indiques lors de la commande. Tu peux commencer à lire en moins de 5 minutes.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Est-ce que ça fonctionne si je gagne peu ?<div class="faq-chev">+</div></button>
+        <div class="faq-a">Oui — et c'est même plus urgent. Les blocages psychologiques sur l'argent frappent tout le monde, quel que soit le niveau de revenus. Quelqu'un qui gagne peu et dépense tout souffre autant qu'un cadre bien payé qui ne peut pas épargner à cause de la pression familiale. La psychologie de l'argent ne connaît pas les tranches de revenus.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Et si la formation ne me convient pas ?<div class="faq-chev">+</div></button>
+        <div class="faq-a">Garantie satisfait ou remboursé 7 jours. Si tu lis la formation et que tu estimes qu'elle ne vaut pas ce que tu as payé, tu envoies un message et tu es remboursé intégralement. Sans justification, sans délai. Tu ne prends aucun risque.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Je peux payer avec Wave ou Orange Money ?<div class="faq-chev">+</div></button>
+        <div class="faq-a">Oui. Nous acceptons Wave, Orange Money, MTN Money et carte bancaire. Tu choisis ton mode de paiement directement sur la page de commande.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GARANTIE -->
+<section class="garantie">
+  <div class="container">
+    <div class="g-icon">🛡️</div>
+    <h2 class="g-title">Garantie 7 jours — Zéro risque</h2>
+    <p class="g-text">Tu lis la formation. Si tu n'es pas convaincu qu'elle vaut largement ce que tu as payé, tu envoies un message et tu es remboursé intégralement. Pas de formulaire. Pas de condition. Juste un message.</p>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final">
+  <h2 class="final-title">Ton argent mérite<br/><span>de rester.</span></h2>
+  <p class="final-sub">Dans 90 jours, quelqu'un qui a lu cette formation aujourd'hui aura transformé sa relation à l'argent. Ce quelqu'un pourrait être toi.</p>
+  <div class="final-btns">
+    <a href="https://shop.learn-and-earn.site/prd_iacii38i/checkout" class="btn-main" style="font-size:18px;padding:22px 52px;">💜 Je commence maintenant — 9 500 FCFA</a>
+    <a href="https://shop.learn-and-earn.site/prd_643rnt0w" class="btn-ghost">Ou commencer avec le Standard — 4 500 FCFA</a>
+    <p class="final-note">🔒 Paiement sécurisé · Livraison instantanée · Garanti 7 jours</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <p>© 2026 <strong>Learn and Earn — Digital Solution</strong>. Tous droits réservés.</p>
+    <p style="margin-top:5px;font-size:11px;">Ce produit est une formation numérique. Les résultats varient selon l'effort et la régularité de chaque personne.</p>
+    <div class="f-links">
+      <a href="#">Politique de confidentialité</a>
+      <a href="#">Conditions générales</a>
+      <a href="#">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<!-- STICKY MOBILE -->
+<div class="sticky-mob">
+  <div>
+    <strong>L'Argent sans Honte 2026</strong>
+    <span>À partir de 4 500 FCFA · Livraison instantanée</span>
+  </div>
+  <a href="#offres" class="btn-main" style="font-size:13px;padding:12px 18px;white-space:nowrap;">Commander →</a>
+</div>
+
+<script>
+// COUNTDOWN
+(function(){
+  let t = 72*3600-1;
+  const h=document.getElementById('th'),m=document.getElementById('tm'),s=document.getElementById('ts');
+  setInterval(()=>{
+    if(t<=0)return; t--;
+    h.textContent=String(Math.floor(t/3600)).padStart(2,'0');
+    m.textContent=String(Math.floor((t%3600)/60)).padStart(2,'0');
+    s.textContent=String(t%60).padStart(2,'0');
+  },1000);
+})();
+
+// FAQ
+function toggleFaq(btn){
+  const item=btn.parentElement;
+  const isOpen=item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(i=>i.classList.remove('open'));
+  if(!isOpen) item.classList.add('open');
+}
+
+// SCROLL REVEAL
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');obs.unobserve(e.target);}});
+},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+
+// SMOOTH SCROLL
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',e=>{
+    const t=document.querySelector(a.getAttribute('href'));
+    if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'});}
+  });
+});
+</script>
+
+<!-- SOCIAL PROOF POPUP -->
+<style>
+#sp-popup{position:fixed;bottom:90px;left:24px;z-index:9999;max-width:320px;min-width:280px;
+  background:#fff;border-radius:16px;
+  box-shadow:0 8px 40px rgba(0,0,0,.14),0 2px 8px rgba(0,0,0,.08);
+  display:flex;align-items:center;gap:12px;padding:14px 16px;
+  border-left:4px solid #2D1B69;transform:translateX(-120%);opacity:0;
+  transition:transform .45s cubic-bezier(.34,1.56,.64,1),opacity .35s ease;
+  font-family:'Plus Jakarta Sans',sans-serif;pointer-events:none;}
+#sp-popup.sp-v{transform:translateX(0);opacity:1;pointer-events:auto;}
+#sp-popup.sp-h{transform:translateX(-120%);opacity:0;
+  transition:transform .35s ease-in,opacity .28s ease-in;}
+.sp-av{width:42px;height:42px;border-radius:50%;display:flex;align-items:center;
+  justify-content:center;font-size:15px;font-weight:800;color:#fff;
+  flex-shrink:0;position:relative;}
+.sp-af{position:absolute;bottom:-2px;right:-2px;font-size:13px;background:#fff;
+  border-radius:50%;width:17px;height:17px;display:flex;align-items:center;
+  justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,.15);}
+.sp-c{flex:1;min-width:0;}
+.sp-n{font-size:13px;font-weight:800;color:#1A1A2E;white-space:nowrap;
+  overflow:hidden;text-overflow:ellipsis;margin-bottom:2px;}
+.sp-a{font-size:12px;color:#444;line-height:1.4;}
+.sp-std{font-weight:700;color:#2D1B69;background:#EDE8F8;
+  padding:1px 6px;border-radius:4px;font-size:11px;}
+.sp-pre{font-weight:700;color:#7B5800;background:#FEF3DC;
+  padding:1px 6px;border-radius:4px;font-size:11px;}
+.sp-t{font-size:11px;color:#999;margin-top:3px;display:flex;align-items:center;gap:4px;}
+.sp-t::before{content:'';width:6px;height:6px;border-radius:50%;background:#2ecc71;
+  display:inline-block;animation:sp-p 1.8s infinite;}
+@keyframes sp-p{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(1.3)}}
+.sp-bg{position:absolute;top:-8px;right:-8px;background:#C0392B;color:#fff;
+  font-size:9px;font-weight:800;padding:2px 7px;border-radius:8px;
+  letter-spacing:.5px;text-transform:uppercase;white-space:nowrap;}
+.sp-x{position:absolute;top:8px;right:10px;background:none;border:none;
+  color:#ccc;font-size:14px;cursor:pointer;line-height:1;padding:2px;transition:color .2s;}
+.sp-x:hover{color:#999;}
+.sp-prog{position:absolute;bottom:0;left:0;height:3px;
+  background:linear-gradient(90deg,#2D1B69,#4A2C9A);border-radius:0 0 0 16px;
+  width:100%;transform-origin:left;animation:sp-pg 10s linear;}
+@keyframes sp-pg{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+@media(max-width:640px){
+  #sp-popup{bottom:90px;left:12px;max-width:260px;min-width:unset;
+    padding:10px 12px;gap:9px;}
+  #sp-popup .sp-av{width:34px;height:34px;font-size:12px;}
+  #sp-popup .sp-n{font-size:12px;}
+  #sp-popup .sp-a{font-size:11px;}
+  #sp-popup .sp-t{font-size:10px;}
+}
+</style>
+<div id="sp-popup" role="alert" aria-live="polite">
+  <div class="sp-av" id="sp-av">MK</div>
+  <div class="sp-c">
+    <div class="sp-n" id="sp-nm">Moussa Konaté</div>
+    <div class="sp-a" id="sp-ac">a acheté le <span class="sp-pre">Pack Premium</span></div>
+    <div class="sp-t" id="sp-tm">il y a 3 minutes</div>
+  </div>
+  <div class="sp-bg">Achat vérifié</div>
+  <button class="sp-x" onclick="spClose()" aria-label="Fermer">✕</button>
+  <div class="sp-prog" id="sp-pg"></div>
+</div>
+<script>
+(function(){
+  var proofs=[
+    {name:"Moussa Konaté",     flag:"🇨🇮",ini:"MK",pack:"Premium", time:"3 minutes"},
+    {name:"Aminata Diop",      flag:"🇸🇳",ini:"AD",pack:"Standard",time:"7 minutes"},
+    {name:"Ibrahima Baldé",    flag:"🇬🇳",ini:"IB",pack:"Premium", time:"11 minutes"},
+    {name:"Fatoumata Traoré",  flag:"🇲🇱",ini:"FT",pack:"Standard",time:"15 minutes"},
+    {name:"Koffi Assieman",    flag:"🇨🇮",ini:"KA",pack:"Premium", time:"19 minutes"},
+    {name:"Ousmane Sall",      flag:"🇸🇳",ini:"OS",pack:"Premium", time:"24 minutes"},
+    {name:"Mariama Diallo",    flag:"🇬🇳",ini:"MD",pack:"Standard",time:"28 minutes"},
+    {name:"Seydou Ouédraogo",  flag:"🇧🇫",ini:"SO",pack:"Premium", time:"33 minutes"},
+    {name:"Bintou Coulibaly",  flag:"🇲🇱",ini:"BC",pack:"Standard",time:"38 minutes"},
+    {name:"Adjoua Kouassi",    flag:"🇨🇮",ini:"AK",pack:"Premium", time:"43 minutes"},
+    {name:"Abdoulaye Cissé",   flag:"🇲🇱",ini:"AC",pack:"Standard",time:"49 minutes"},
+    {name:"Rokiatou Barry",    flag:"🇬🇳",ini:"RB",pack:"Premium", time:"54 minutes"},
+    {name:"Cheikh Ndoye",      flag:"🇸🇳",ini:"CN",pack:"Standard",time:"59 minutes"},
+    {name:"Nafi Sawadogo",     flag:"🇧🇫",ini:"NS",pack:"Premium", time:"1 heure"},
+    {name:"Lamine Touré",      flag:"🇸🇳",ini:"LT",pack:"Standard",time:"1h 08 min"},
+  ];
+  var avColors=["2D1B69","D4900A","1A7A4A","C0392B","2471A3","4A2C9A","7B3F1A"];
+  var idx=0,closed=false,timer=null,sw=null;
+  function show(i){
+    if(closed)return;
+    var p=proofs[i%proofs.length];
+    var pop=document.getElementById('sp-popup');
+    var av=document.getElementById('sp-av');
+    var nm=document.getElementById('sp-nm');
+    var ac=document.getElementById('sp-ac');
+    var tm=document.getElementById('sp-tm');
+    var pg=document.getElementById('sp-pg');
+    av.textContent=p.ini;
+    av.style.background='#'+avColors[i%avColors.length];
+    var fl=av.querySelector('.sp-af');
+    if(!fl){fl=document.createElement('span');fl.className='sp-af';av.appendChild(fl);}
+    fl.textContent=p.flag;
+    nm.textContent=p.name;
+    var cls=p.pack==='Premium'?'sp-pre':'sp-std';
+    ac.innerHTML='a achet\u00e9 le <span class="'+cls+'">Pack '+p.pack+'</span>';
+    tm.textContent='il y a '+p.time;
+    pg.style.animation='none';pg.offsetHeight;pg.style.animation='sp-pg 10s linear';
+    pop.classList.remove('sp-h');pop.classList.add('sp-v');
+  }
+  function cycle(){
+    if(closed)return;
+    var pop=document.getElementById('sp-popup');
+    pop.classList.add('sp-h');pop.classList.remove('sp-v');
+    sw=setTimeout(function(){if(closed)return;idx=(idx+1)%proofs.length;show(idx);},600);
+  }
+  window.spClose=function(){
+    closed=true;clearInterval(timer);clearTimeout(sw);
+    var pop=document.getElementById('sp-popup');
+    pop.classList.add('sp-h');pop.classList.remove('sp-v');
+  };
+  setTimeout(function(){
+    idx=Math.floor(Math.random()*proofs.length);
+    show(idx);timer=setInterval(cycle,10000);
+  },3000);
+})();
+</script>
+
+<!-- ASSISTANT IA -->
+<style>
+#ai-fab{position:fixed;bottom:90px;right:24px;width:56px;height:56px;
+  background:linear-gradient(135deg,#2D1B69,#4A2C9A);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;
+  box-shadow:0 8px 28px rgba(45,27,105,.45);z-index:1000;border:none;
+  transition:transform .2s,box-shadow .2s;
+  animation:ai-p 2.5s 4s ease infinite;}
+@keyframes ai-p{0%,100%{box-shadow:0 8px 28px rgba(45,27,105,.45)}50%{box-shadow:0 8px 44px rgba(45,27,105,.7)}}
+#ai-fab:hover{transform:scale(1.1);}
+#ai-fab svg{width:26px;height:26px;fill:#fff;}
+#ai-lbl{position:fixed;bottom:154px;right:24px;background:#2D1B69;color:#fff;
+  font-family:'Plus Jakarta Sans',sans-serif;font-size:12px;font-weight:700;
+  padding:6px 13px;border-radius:20px;z-index:1000;white-space:nowrap;
+  box-shadow:0 4px 14px rgba(0,0,0,.15);pointer-events:none;
+  animation:fadeInL .5s 4.5s both;}
+@keyframes fadeInL{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+#ai-lbl::after{content:"";position:absolute;bottom:-6px;right:18px;
+  border:6px solid transparent;border-top-color:#2D1B69;border-bottom:none;}
+#ai-win{position:fixed;bottom:90px;right:24px;width:352px;max-height:555px;
+  background:#fff;border-radius:20px;
+  box-shadow:0 24px 72px rgba(0,0,0,.18);z-index:1001;display:none;
+  flex-direction:column;overflow:hidden;border:1px solid #E8E5F5;
+  font-family:'Plus Jakarta Sans',sans-serif;}
+#ai-win.open{display:flex;animation:slideUp .3s ease;}
+@keyframes slideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.ai-hdr{background:linear-gradient(135deg,#2D1B69,#4A2C9A);padding:13px 17px;
+  display:flex;align-items:center;gap:11px;flex-shrink:0;}
+.ai-hav{width:37px;height:37px;background:rgba(255,255,255,.18);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;}
+.ai-hn{color:#fff;font-weight:800;font-size:13.5px;}
+.ai-hs{color:rgba(255,255,255,.7);font-size:11px;display:flex;align-items:center;gap:3px;margin-top:2px;}
+.ai-dot{width:6px;height:6px;background:#2ecc71;border-radius:50%;}
+.ai-xb{background:rgba(255,255,255,.14);border:none;cursor:pointer;color:#fff;
+  font-size:15px;width:28px;height:28px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;transition:background .2s;margin-left:auto;}
+.ai-xb:hover{background:rgba(255,255,255,.26);}
+.ai-msgs{flex:1;overflow-y:auto;padding:13px;display:flex;flex-direction:column;
+  gap:11px;background:#F7F5FC;}
+.ai-msg{display:flex;gap:7px;align-items:flex-end;animation:mIn .3s ease;}
+@keyframes mIn{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+.ai-msg.user{flex-direction:row-reverse;}
+.ai-mav{width:26px;height:26px;border-radius:50%;display:flex;align-items:center;
+  justify-content:center;font-size:12px;flex-shrink:0;font-weight:700;}
+.ai-mav.bot{background:#2D1B69;color:#fff;}
+.ai-mav.usr{background:#D4900A;color:#0F0A1E;}
+.ai-bub{max-width:82%;padding:9px 13px;border-radius:14px;font-size:13px;
+  line-height:1.65;color:#222;}
+.ai-msg.bot .ai-bub{background:#fff;border:1px solid #E8E5F5;
+  border-bottom-left-radius:4px;box-shadow:0 2px 6px rgba(0,0,0,.04);}
+.ai-msg.user .ai-bub{background:#2D1B69;color:#fff;border-bottom-right-radius:4px;}
+.ai-sugg{padding:7px 13px;display:flex;flex-wrap:wrap;gap:5px;
+  background:#F7F5FC;border-top:1px solid #E8E5F5;flex-shrink:0;}
+.ai-sb{background:#fff;border:1.5px solid #2D1B69;color:#2D1B69;
+  font-family:'Plus Jakarta Sans',sans-serif;font-size:11px;font-weight:700;
+  padding:4px 11px;border-radius:100px;cursor:pointer;transition:all .2s;white-space:nowrap;}
+.ai-sb:hover{background:#2D1B69;color:#fff;}
+.ai-inp-a{padding:10px 13px;display:flex;gap:7px;background:#fff;
+  border-top:1px solid #E8E5F5;flex-shrink:0;align-items:center;}
+.ai-inp{flex:1;border:1.5px solid #E8E5F5;border-radius:22px;padding:8px 13px;
+  font-family:'Plus Jakarta Sans',sans-serif;font-size:13px;outline:none;
+  transition:border-color .2s;resize:none;max-height:72px;overflow-y:auto;line-height:1.4;}
+.ai-inp:focus{border-color:#2D1B69;}
+.ai-send{width:35px;height:35px;background:linear-gradient(135deg,#2D1B69,#4A2C9A);
+  border:none;border-radius:50%;cursor:pointer;display:flex;align-items:center;
+  justify-content:center;flex-shrink:0;transition:transform .2s;}
+.ai-send:hover{transform:scale(1.1);}
+.ai-send svg{width:14px;height:14px;fill:#fff;}
+.ai-ty{display:flex;gap:4px;align-items:center;padding:9px 12px;background:#fff;
+  border:1px solid #E8E5F5;border-radius:14px;border-bottom-left-radius:4px;width:fit-content;}
+.ai-ty span{width:6px;height:6px;background:#2D1B69;border-radius:50%;
+  animation:ty 1.2s infinite;opacity:.4;}
+.ai-ty span:nth-child(2){animation-delay:.2s;}
+.ai-ty span:nth-child(3){animation-delay:.4s;}
+@keyframes ty{0%,100%{opacity:.4;transform:translateY(0)}50%{opacity:1;transform:translateY(-4px)}}
+.ai-cta{display:inline-block;padding:6px 13px;border-radius:7px;font-weight:800;
+  font-size:12px;text-decoration:none;margin-top:7px;margin-right:5px;transition:transform .2s;cursor:pointer;}
+.ai-cta:hover{transform:translateY(-2px);}
+.ai-cta.std{background:#EDE8F8;color:#2D1B69;border:1.5px solid #2D1B69;}
+.ai-cta.pre{background:linear-gradient(135deg,#D4900A,#F0B429);color:#0F0A1E;}
+@media(max-width:640px){
+  #ai-win{width:calc(100vw - 28px);right:14px;bottom:80px;}
+  #ai-fab{bottom:80px;right:16px;}
+  #ai-lbl{bottom:146px;right:16px;}
+}
+</style>
+<div id="ai-lbl">💜 Une question ?</div>
+<button id="ai-fab" onclick="toggleAI()" aria-label="Assistant">
+  <svg viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-2 12H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg>
+</button>
+<div id="ai-win">
+  <div class="ai-hdr">
+    <div class="ai-hav">💜</div>
+    <div style="flex:1;">
+      <div class="ai-hn">Assistant Learn & Earn</div>
+      <div class="ai-hs"><div class="ai-dot"></div>En ligne · Répond instantanément</div>
+    </div>
+    <button class="ai-xb" onclick="toggleAI()">✕</button>
+  </div>
+  <div class="ai-msgs" id="ai-msgs"></div>
+  <div class="ai-sugg" id="ai-sugg">
+    <button class="ai-sb" onclick="aiSend(this.textContent)">Standard ou Premium ?</button>
+    <button class="ai-sb" onclick="aiSend(this.textContent)">Comment payer ?</button>
+    <button class="ai-sb" onclick="aiSend(this.textContent)">C'est pour qui ?</button>
+    <button class="ai-sb" onclick="aiSend(this.textContent)">Livraison rapide ?</button>
+  </div>
+  <div class="ai-inp-a">
+    <textarea class="ai-inp" id="ai-inp" placeholder="Pose ta question..." rows="1"></textarea>
+    <button class="ai-send" onclick="aiSendMsg()"><svg viewBox="0 0 24 24"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg></button>
+  </div>
+</div>
+<script>
+(function(){
+  var SL="https://shop.learn-and-earn.site/prd_643rnt0w";
+  var PL="https://shop.learn-and-earn.site/prd_iacii38i/checkout";
+
+  var KB=[
+    {k:["diff","standard","premium","choisir","offre","lequel","prendre"],
+     r:"Voici les deux offres :<br><br><b>\uD83D\uDC9C Standard \u2014 4 500 FCFA</b><br>Formation compl\u00e8te 22 pages, 6 modules, quiz profil, 4 portraits africains, scripts conversations, plan 90 jours.<br><br><b>\u2B50 Premium \u2014 9 500 FCFA</b><br>Tout le Standard + 15 affirmations financi\u00e8res + 10 livres recommand\u00e9s.<br><br><a href='"+SL+"' class='ai-cta std'>Standard \u2014 4 500</a><a href='"+PL+"' class='ai-cta pre'>\u2B50 Premium \u2014 9 500</a>"},
+    {k:["payer","wave","orange","mtn","carte","paiement","moyen"],
+     r:"Tu peux payer avec :<br><br>\uD83D\uDC99 <b>Wave</b><br>\uD83D\uDFE0 <b>Orange Money</b><br>\uD83D\uDFE1 <b>MTN Money</b><br>\uD83D\uDCB3 <b>Carte bancaire</b><br><br><a href='"+SL+"' class='ai-cta std'>Standard</a><a href='"+PL+"' class='ai-cta pre'>\u2B50 Premium</a>"},
+    {k:["livraison","recevoir","quand","telecharger","recup"],
+     r:"La livraison est <b>instantan\u00e9e</b> \u2705<br><br>D\u00e8s ton paiement confirm\u00e9, tu re\u00e7ois le lien de t\u00e9l\u00e9chargement par <b>WhatsApp ou email</b>. Tu peux commencer \u00e0 lire en moins de 5 minutes."},
+    {k:["garanti","rembours","risque","satisfait","retour"],
+     r:"Tu es prot\u00e9g\u00e9 par une <b>garantie satisfait ou rembours\u00e9 7 jours</b> \uD83D\uDEE1\uFE0F<br><br>Si la formation ne te convient pas, un simple message suffit et tu es rembours\u00e9 <b>int\u00e9gralement</b>. Sans justification, sans d\u00e9lai."},
+    {k:["pour qui","concerne","utile","adapte","debutant","pression familiale"],
+     r:"Cette formation est faite pour tout Africain qui :<br><br>\u2022 Donne de l\u2019argent sous pression familiale<br>\u2022 D\u00e9pense sans pouvoir s\u2019arr\u00eater<br>\u2022 A peur d\u2019investir<br>\u2022 Se sent coupable quand il r\u00e9ussit<br>\u2022 N\u2019arrive pas \u00e0 garder ce qu\u2019il gagne<br><br>Tout en langage simple, exemples africains concrets."},
+    {k:["contenu","module","quoi","apprendre","programme","theme"],
+     r:"La formation contient <b>22 pages de contenu concret</b> :<br><br>\uD83D\uDC9C Module 1 \u2014 Croyances h\u00e9rit\u00e9es<br>\uD83D\uDC68\u200D\uD83D\uDC69\u200D\uD83D\uDC67\u200D\uD83D\uDC66 Module 2 \u2014 Pression familiale<br>\uD83C\uDFC6 Module 3 \u2014 Culpabilit\u00e9 de r\u00e9ussir<br>\uD83E\uDDE9 Module 4 \u2014 Les 7 biais psychologiques<br>\uD83C\uDFD7\uFE0F Modules 5 & 6 \u2014 Nouvelle relation + Action<br><br>Plus : quiz, 4 portraits africains, scripts, plan 90 jours."},
+    {k:["conflit","dire non","relation","proche","parent","famille prend"],
+     r:"La formation inclut des <b>scripts de conversation pr\u00e9cis</b> pour g\u00e9rer les situations familiales sans conflit.<br><br>L\u2019objectif n\u2019est pas de couper les liens \u2014 c\u2019est de les transformer en relations plus saines. La plupart constatent que leurs relations s\u2019am\u00e9liorent."},
+    {k:["prix","combien","fcfa","cout","cher","tarif"],
+     r:"Deux offres :<br><br>\uD83D\uDC9C <b>Standard \u2014 4 500 FCFA</b><br>\u2B50 <b>Premium \u2014 9 500 FCFA</b><br><br>Moins cher qu\u2019un repas au restaurant \u2014 une transformation qui dure.<br><br><a href='"+SL+"' class='ai-cta std'>Standard</a><a href='"+PL+"' class='ai-cta pre'>\u2B50 Premium</a>"},
+    {k:["quiz","profil","genereux","depensier","paralys","batisseur"],
+     r:"La formation inclut un <b>quiz de 4 questions</b> pour identifier ton profil :<br><br>\uD83E\uDD32 Le G\u00e9n\u00e9reux Compulsif<br>\uD83D\uDCB8 Le D\u00e9pensier \u00c9motionnel<br>\uD83D\uDE28 Le Paralyss\u00e9 par la Peur<br>\uD83C\uDFD7\uFE0F Le B\u00e2tisseur<br><br>Chaque profil a ses conseils personnalis\u00e9s."},
+    {k:["affirmation","livre","bonus","recommande"],
+     r:"Le Pack Premium inclut deux bonus :<br><br>\uD83D\uDC9C <b>15 affirmations financi\u00e8res africaines</b> \u2014 \u00e0 lire chaque matin<br>\uD83D\uDCDA <b>10 livres recommand\u00e9s</b> avec description<br><br><a href='"+PL+"' class='ai-cta pre'>\u2B50 Premium \u2014 9 500 FCFA</a>"},
+    {k:["plan","90 jour","semaine","action"],
+     r:"La formation inclut un <b>plan 90 jours semaine par semaine</b> :<br><br>\uD83D\uDCC5 S1 \u2014 Diagnostic et prise de conscience<br>\uD83D\uDCC5 S2 \u2014 Mise en place des fondations<br>\uD83D\uDCC5 S3 \u2014 Gestion de la pression familiale<br>\uD83D\uDCC5 S4 \u2014 Ancrage des habitudes<br>\uD83D\uDCC5 S5\u201313 \u2014 Consolidation et investissement"},
+    {k:["bonjour","salut","hello","bonsoir","coucou"],
+     r:"Bonjour ! \uD83D\uDE0A Ravi de te parler. Je suis l\u2019assistant de la formation <b>\u00abL\u2019Argent sans Honte\u00bb</b>.<br><br>Tu as une question sur le contenu, les offres ou le paiement ?"},
+    {k:["merci","super","parfait","genial","cool"],
+     r:"Avec plaisir ! \uD83D\uDE0A N\u2019h\u00e9site pas si tu as d\u2019autres questions.<br><br><a href='"+SL+"' class='ai-cta std'>Standard \u2014 4 500</a><a href='"+PL+"' class='ai-cta pre'>\u2B50 Premium \u2014 9 500</a>"},
+    {k:["argent part","j'arrive pas","epargner","epargne","garder argent","rien reste"],
+     r:"Ce que tu d\u00e9cris, c\u2019est exactement ce que le Module 2 adresse \u2014 la pression familiale qui vide ton compte avant que tu puisses planifier.<br><br>La formation te donne des <b>scripts exacts</b> pour poser des limites sans briser les liens. Tu veux en savoir plus sur le contenu ?"},
+    {k:["depense trop","achete trop","impulsi","controle","arreter de depenser"],
+     r:"C\u2019est le profil <b>D\u00e9pensier \u00c9motionnel</b> \u2014 tu d\u00e9penses quand tu es stress\u00e9, content, ou pour para\u00eetre. C\u2019est un biais psychologique, pas un manque de volont\u00e9.<br><br>Le Module 4 explique pourquoi \u00e7a se produit et comment briser ce cycle avec la r\u00e8gle des 48h et d\u2019autres outils concrets."},
+    {k:["peur investir","pas oser","perdre","investir"],
+     r:"La peur d\u2019investir est l\u2019un des 7 biais couverts dans la formation. Ce n\u2019est pas de la l\u00e2chet\u00e9 \u2014 c\u2019est une r\u00e9ponse h\u00e9rit\u00e9e \u00e0 des ann\u00e9es d\u2019ins\u00e9curit\u00e9 \u00e9conomique.<br><br>La formation t\u2019apprend \u00e0 apprivoiser ce risque progressivement, avec des \u00e9tapes concr\u00e8tes."},
+    {k:["culpabilite","coupable","reussir","meriter","honte","honte de reussir"],
+     r:"La culpabilit\u00e9 de r\u00e9ussir est un blocage tr\u00e8s r\u00e9el et tr\u00e8s r\u00e9pandu en Afrique \u2014 le Module 3 lui est enti\u00e8rement d\u00e9di\u00e9.<br><br>On y parle du syndrome de l\u2019imposteur version africaine, du sabotage inconscient, et de comment construire sa r\u00e9ussite sans se sentir tra\u00eetre."},
+    {k:["ca marche","vraiment","efficace","resultat","preuve","concret"],
+     r:"La formation s\u2019appuie sur des situations r\u00e9elles v\u00e9cues par des Africains. Elle inclut <b>4 portraits africains r\u00e9els</b> (Kofi, Mariama, Seydou, Aissa) avec leurs blocages et r\u00e9sultats obtenus.<br><br>Et tu es prot\u00e9g\u00e9 par une <b>garantie 7 jours satisfait ou rembours\u00e9</b>."},
+    {k:["je sais pas","hesiter","pas sur","reflechir","douter"],
+     r:"C\u2019est normal d\u2019h\u00e9siter \uD83D\uDE0A Voil\u00e0 ce que je peux te dire :<br><br>\u2705 Tu lis la formation en 2h<br>\u2705 Tu peux l\u2019appliquer d\u00e8s ce soir<br>\u2705 Tu as 7 jours pour demander un remboursement<br><br>Le risque est vraiment z\u00e9ro. Qu\u2019est-ce qui te retient ?"},
+    {k:["senegal","cote divoire","mali","burkina","cameroun","guinee","togo","benin","afrique"],
+     r:"La formation est adapt\u00e9e \u00e0 <b>toute l\u2019Afrique francophone</b> \uD83C\uDF0D<br><br>Les exemples viennent du S\u00e9n\u00e9gal, de la C\u00f4te d\u2019Ivoire, du Cameroun et du Burkina Faso. Les blocages et les solutions fonctionnent partout sur le continent."},
+    {k:["combien de temps","lire","long","pages","duree"],
+     r:"La formation fait <b>22 pages bien structur\u00e9es</b> \u2014 tu peux la lire en <b>2 \u00e0 3 heures</b>.<br><br>Elle est organis\u00e9e en 6 modules progressifs avec quiz, portraits, scripts et plan d\u2019action \u2014 tout est directement actionnable."},
+  ];
+
+  var FALLBACK="Je n\u2019ai pas la r\u00e9ponse exacte \u00e0 \u00e7a \uD83D\uDE0A Mais la formation couvre tout ce qui bloque les Africains dans leur rapport \u00e0 l\u2019argent.<br><br>Tu veux que je t\u2019explique ce qu\u2019elle contient ?<br><br><a href='"+SL+"' class='ai-cta std'>Standard \u2014 4 500</a><a href='"+PL+"' class='ai-cta pre'>\u2B50 Premium \u2014 9 500</a>";
+  var GREET="Bonjour ! \uD83D\uDC4B Je suis l\u2019assistant de la formation <b>\u00abL\u2019Argent sans Honte\u00bb</b>.<br><br>Je suis l\u00e0 pour r\u00e9pondre \u00e0 toutes tes questions \u2014 contenu, blocages financiers, offres ou paiement.<br><br>Par quoi tu veux commencer ?";
+
+  function norm(str){
+    return str.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/['']/g,"");
+  }
+  function getReply(txt){
+    var low=norm(txt);
+    for(var i=0;i<KB.length;i++)
+      for(var j=0;j<KB[i].k.length;j++)
+        if(low.indexOf(norm(KB[i].k[j]))!==-1) return KB[i].r;
+    return FALLBACK;
+  }
+
+  var isOpen=false,init=false;
+  window.toggleAI=function(){
+    isOpen=!isOpen;
+    var win=document.getElementById("ai-win");
+    var lbl=document.getElementById("ai-lbl");
+    if(isOpen){
+      win.classList.add("open");
+      if(lbl) lbl.style.display="none";
+      if(!init){
+        init=true;
+        setTimeout(function(){
+          showTy();
+          setTimeout(function(){ removeTy(); addBot(GREET); },900);
+        },400);
+      }
+    } else {
+      win.classList.remove("open");
+    }
+  };
+  function addBot(html){
+    var msgs=document.getElementById("ai-msgs");
+    var d=document.createElement("div"); d.className="ai-msg bot";
+    d.innerHTML="<div class=\"ai-mav bot\">\uD83D\uDC9C</div><div class=\"ai-bub\">"+html+"</div>";
+    msgs.appendChild(d); msgs.scrollTop=msgs.scrollHeight;
+  }
+  function addUser(txt){
+    var msgs=document.getElementById("ai-msgs");
+    var d=document.createElement("div"); d.className="ai-msg user";
+    d.innerHTML="<div class=\"ai-bub\">"+txt+"</div><div class=\"ai-mav usr\">\uD83D\uDC64</div>";
+    msgs.appendChild(d); msgs.scrollTop=msgs.scrollHeight;
+  }
+  function showTy(){
+    var msgs=document.getElementById("ai-msgs");
+    var d=document.createElement("div"); d.className="ai-msg bot"; d.id="ai-ty";
+    d.innerHTML="<div class=\"ai-mav bot\">\uD83D\uDC9C</div><div class=\"ai-ty\"><span></span><span></span><span></span></div>";
+    msgs.appendChild(d); msgs.scrollTop=msgs.scrollHeight;
+  }
+  function removeTy(){ var t=document.getElementById("ai-ty"); if(t) t.remove(); }
+
+  window.aiSendMsg=function(){
+    var inp=document.getElementById("ai-inp");
+    var txt=inp.value.trim(); if(!txt) return;
+    inp.value=""; inp.style.height="auto";
+    var sugg=document.getElementById("ai-sugg"); if(sugg) sugg.style.display="none";
+    addUser(txt); showTy();
+    setTimeout(function(){ removeTy(); addBot(getReply(txt)); }, 700+Math.random()*500);
+  };
+  window.aiSend=function(txt){
+    document.getElementById("ai-inp").value=txt;
+    window.aiSendMsg();
+  };
+  document.addEventListener("DOMContentLoaded",function(){
+    var inp=document.getElementById("ai-inp"); if(!inp) return;
+    inp.addEventListener("keydown",function(e){
+      if(e.key==="Enter"&&!e.shiftKey){ e.preventDefault(); window.aiSendMsg(); }
+    });
+    inp.addEventListener("input",function(){
+      this.style.height="auto";
+      this.style.height=Math.min(this.scrollHeight,72)+"px";
+    });
+  });
+})();
+</script>
+</body>
+</html>
